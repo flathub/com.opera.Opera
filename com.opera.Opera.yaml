@@ -98,8 +98,8 @@ modules:
         only-arches:
           - x86_64
         url: 
-          https://get.geo.opera.com/pub/opera/desktop/141.0.6089.33/linux/opera-stable_141.0.6089.33_amd64.deb
-        sha256: d6902cad486842c1c5671af7ca7735623e88835a86457b480ab4634c5fc53bb6
+          https://get.geo.opera.com/pub/opera/desktop/142.0.6098.32/linux/opera-stable_142.0.6098.32_amd64.deb
+        sha256: 88c938ba9fca5aeebd100472dee7975b5e1e1e6d423a4a96ed1097bad7ed8f55
         x-checker-data:
           is-main-source: true
           type: anitya
@@ -126,8 +126,8 @@ modules:
     sources:
       - type: archive
         url: 
-          https://github.com/Ld-Hagen/nwjs-ffmpeg-prebuilt/releases/download/nwjs-ffmpeg-0.120.0/0.120.0-linux-x64.zip
-        sha256: a3779312367b67ce87f5192be16bdd837f7f4a7df4e6894fd7200bf750cbbd45
+          https://github.com/Ld-Hagen/nwjs-ffmpeg-prebuilt/releases/download/nwjs-ffmpeg-0.121.0/0.121.0-linux-x64.zip
+        sha256: 93b16369263a3680727d34f7729d4c34b763c019a28e5fcf221778fef2f104a3
         x-checker-data:
           type: json
           url: https://api.github.com/repos/Ld-Hagen/nwjs-ffmpeg-prebuilt/releases/latest
