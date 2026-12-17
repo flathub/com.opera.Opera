@@ -3,11 +3,14 @@
   <id>com.opera.Opera</id>
   <launchable type="desktop-id">com.opera.Opera.desktop</launchable>
   <name>Opera</name>
-  <developer_name>Opera</developer_name>
+  <developer id="com.opera">
+    <name>Opera</name>
+  </developer>
   <summary>Your personal browser</summary>
   <metadata_license>CC0-1.0</metadata_license>
-  <project_license>LicenseRef-proprietary</project_license>
+  <project_license>LicenseRef-proprietary=https://www.opera.com/legal/eula-computers</project_license>
   <url type="homepage">https://www.opera.com/</url>
+  <url type="bugtracker">https://opera.atlassian.net/servicedesk/customer/portal/52</url>
   <url type="faq">https://help.opera.com/en/faq/</url>
   <url type="help">https://www.opera.com/help</url>
   <description>
