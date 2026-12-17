@@ -30,6 +30,8 @@ finish-args:
   - --own-name=org.mpris.MediaPlayer2.chromium.*
   - --filesystem=xdg-download
   - --filesystem=/run/.heim_org.h5l.kcm-socket
+  # To load policies from the host's /etc/opt/opera/policies (see opera.sh)
+  - --filesystem=host-etc:ro
   - --persist=.pki
   # For GNOME proxy resolution
   - --filesystem=xdg-run/dconf
