@@ -51,252 +51,342 @@
   </screenshots>
   <releases>
     <release version="142.0.6098.32" date="2026-12-10">
-      <description></description>
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-142/</url>
+      <description>
+        <ul>
+          <li>Updated Chromium to 159.0.8154.59</li>
+          <li>Fixed a crash related to dialog bubbles</li>
+          <li>Fixed the Clear browsing data popup not fitting longer translations</li>
+          <li>The search box in Settings is now focused by default</li>
+        </ul>
+      </description>
     </release>
     <release version="141.0.6089.33" date="2026-11-27">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-141/</url>
       <description/>
     </release>
     <release version="140.0.6074.36" date="2026-11-18">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-140/</url>
       <description/>
     </release>
     <release version="139.0.6053.22" date="2026-10-29">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-139/</url>
       <description/>
     </release>
     <release version="136.0.6008.80" date="2026-09-30">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-136/</url>
       <description/>
     </release>
     <release version="136.0.6008.52" date="2026-09-24">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-136/</url>
       <description/>
     </release>
     <release version="135.0.5973.92" date="2026-09-04">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-135/</url>
       <description/>
     </release>
     <release version="133.0.5932.60" date="2026-07-16">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-133/</url>
       <description/>
     </release>
     <release version="133.0.5932.34" date="2026-07-09">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-133/</url>
       <description/>
     </release>
     <release version="133.0.5932.24" date="2026-07-03">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-133/</url>
       <description/>
     </release>
     <release version="132.0.5905.102" date="2026-06-24">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-132/</url>
       <description/>
     </release>
     <release version="132.0.5905.37" date="2026-06-10">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-132/</url>
       <description/>
     </release>
     <release version="132.0.5905.22" date="2026-06-03">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-132/</url>
       <description/>
     </release>
     <release version="131.0.5877.24" date="2026-05-06">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-131/</url>
       <description/>
     </release>
     <release version="130.0.5847.12" date="2026-04-08">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-130/</url>
       <description/>
     </release>
     <release version="129.0.5823.28" date="2026-03-26">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-129/</url>
       <description/>
     </release>
     <release version="128.0.5807.77" date="2026-03-13">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-128/</url>
       <description/>
     </release>
     <release version="128.0.5807.37" date="2026-03-03">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-128/</url>
       <description/>
     </release>
     <release version="127.0.5778.76" date="2026-02-18">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-127/</url>
       <description/>
     </release>
     <release version="127.0.5778.47" date="2026-02-11">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-127/</url>
       <description/>
     </release>
     <release version="127.0.5778.14" date="2026-02-02">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-127/</url>
       <description/>
     </release>
     <release version="126.0.5750.59" date="2026-01-22">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-126/</url>
       <description/>
     </release>
     <release version="126.0.5750.43" date="2026-01-15">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-126/</url>
       <description/>
     </release>
     <release version="126.0.5750.18" date="2026-01-08">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-126/</url>
       <description/>
     </release>
     <release version="125.0.5729.15" date="2025-12-05">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-125/</url>
       <description/>
     </release>
     <release version="124.0.5705.42" date="2025-11-20">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-124/</url>
       <description/>
     </release>
     <release version="123.0.5669.47" date="2025-11-05">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-123/</url>
       <description/>
     </release>
     <release version="122.0.5643.142" date="2025-10-09">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-122/</url>
       <description/>
     </release>
     <release version="122.0.5643.92" date="2025-09-30">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-122/</url>
       <description/>
     </release>
     <release version="122.0.5643.71" date="2025-09-24">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-122/</url>
       <description/>
     </release>
     <release version="122.0.5643.51" date="2025-09-18">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-122/</url>
       <description/>
     </release>
     <release version="122.0.5643.24" date="2025-09-16">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-122/</url>
       <description/>
     </release>
     <release version="122.0.5643.17" date="2025-09-11">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-122/</url>
       <description/>
     </release>
     <release version="121.0.5600.50" date="2025-09-03">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-121/</url>
       <description/>
     </release>
     <release version="121.0.5600.38" date="2025-08-28">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-121/</url>
       <description/>
     </release>
     <release version="120.0.5543.201" date="2025-08-25">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-120/</url>
       <description/>
     </release>
     <release version="120.0.5543.161" date="2025-08-07">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-120/</url>
       <description/>
     </release>
     <release version="120.0.5543.128" date="2025-07-31">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-120/</url>
       <description/>
     </release>
     <release version="120.0.5543.93" date="2025-07-17">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-120/</url>
       <description/>
     </release>
     <release version="120.0.5543.61" date="2025-07-09">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-120/</url>
       <description/>
     </release>
     <release version="120.0.5543.38" date="2025-07-02">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-120/</url>
       <description/>
     </release>
     <release version="119.0.5497.141" date="2025-06-26">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-119/</url>
       <description/>
     </release>
     <release version="119.0.5497.131" date="2025-06-24">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-119/</url>
       <description/>
     </release>
     <release version="119.0.5497.110" date="2025-06-17">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-119/</url>
       <description/>
     </release>
     <release version="119.0.5497.88" date="2025-06-11">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-119/</url>
       <description/>
     </release>
     <release version="119.0.5497.70" date="2025-06-04">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-119/</url>
       <description/>
     </release>
     <release version="119.0.5497.56" date="2025-05-28">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-119/</url>
       <description/>
     </release>
     <release version="119.0.5497.40" date="2025-05-20">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-119/</url>
       <description/>
     </release>
     <release version="119.0.5497.38" date="2025-05-19">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-119/</url>
       <description/>
     </release>
     <release version="119.0.5497.29" date="2025-05-13">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-119/</url>
       <description/>
     </release>
     <release version="118.0.5461.83" date="2025-05-05">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-118/</url>
       <description/>
     </release>
     <release version="118.0.5461.60" date="2025-04-23">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-118/</url>
       <description/>
     </release>
     <release version="118.0.5461.41" date="2025-04-15">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-118/</url>
       <description/>
     </release>
     <release version="117.0.5408.197" date="2025-04-02">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-117/</url>
       <description/>
     </release>
     <release version="117.0.5408.163" date="2025-03-27">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-117/</url>
       <description/>
     </release>
     <release version="117.0.5408.154" date="2025-03-25">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-117/</url>
       <description/>
     </release>
     <release version="117.0.5408.142" date="2025-03-20">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-117/</url>
       <description/>
     </release>
     <release version="117.0.5408.93" date="2025-03-11">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-117/</url>
       <description/>
     </release>
     <release version="117.0.5408.53" date="2025-02-28">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-117/</url>
       <description/>
     </release>
     <release version="117.0.5408.39" date="2025-02-24">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-117/</url>
       <description/>
     </release>
     <release version="117.0.5408.35" date="2025-02-19">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-117/</url>
       <description/>
     </release>
     <release version="117.0.5408.32" date="2025-02-13">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-117/</url>
       <description/>
     </release>
     <release version="116.0.5366.71" date="2025-01-28">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-116/</url>
       <description/>
     </release>
     <release version="116.0.5366.51" date="2025-01-21">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-116/</url>
       <description/>
     </release>
     <release version="116.0.5366.35" date="2025-01-14">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-116/</url>
       <description/>
     </release>
     <release version="116.0.5366.21" date="2025-01-08">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-116/</url>
       <description/>
     </release>
     <release version="115.0.5322.119" date="2024-12-23">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-115/</url>
       <description/>
     </release>
     <release version="115.0.5322.109" date="2024-12-18">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-115/</url>
       <description/>
     </release>
     <release version="115.0.5322.77" date="2024-12-05">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-115/</url>
       <description/>
     </release>
     <release version="115.0.5322.68" date="2024-11-27">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-115/</url>
       <description/>
     </release>
     <release version="114.0.5282.185" date="2024-11-12">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-114/</url>
       <description/>
     </release>
     <release version="114.0.5282.154" date="2024-11-05">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-114/</url>
       <description/>
     </release>
     <release version="114.0.5282.144" date="2024-10-31">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-114/</url>
       <description/>
     </release>
     <release version="114.0.5282.115" date="2024-10-23">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-114/</url>
       <description/>
     </release>
     <release version="114.0.5282.102" date="2024-10-15">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-114/</url>
       <description/>
     </release>
     <release version="114.0.5282.86" date="2024-10-07">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-114/</url>
       <description/>
     </release>
     <release version="114.0.5282.21" date="2024-09-25">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-114/</url>
       <description/>
     </release>
     <release version="113.0.5230.86" date="2024-09-11">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-113/</url>
       <description/>
     </release>
     <release version="113.0.5230.62" date="2024-09-04">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-113/</url>
       <description/>
     </release>
     <release version="113.0.5230.32" date="2024-08-23">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-113/</url>
       <description/>
     </release>
     <release version="112.0.5197.53" date="2024-08-06">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-112/</url>
       <description/>
     </release>
     <release version="112.0.5197.30" date="2024-07-19">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-112/</url>
       <description/>
     </release>
     <release version="112.0.5197.25" date="2024-07-16">
+      <url type="details">https://blogs.opera.com/desktop/changelog-for-112/</url>
       <description/>
     </release>
     <release version="112.0.5197.24" date="2024-07-11">
