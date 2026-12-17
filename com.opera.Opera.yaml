@@ -86,6 +86,9 @@ modules:
       # Unpack Opera from deb archive
       - bsdtar --to-stdout -xf opera.deb 'data.tar*' | bsdtar -xf - --strip-components=4
         --include='./usr/lib/x86_64-linux-gnu/opera-stable'
+        --include='./usr/share/doc/opera-stable/copyright'
+      - install -Dm 644 opera-stable/copyright -t ${FLATPAK_DEST}/share/licenses/${FLATPAK_ID}/opera
+      - rm opera-stable/copyright
       - mv opera-stable ${FLATPAK_DEST}/opera
       - install -Dm 644 cobalt.ini ${FLATPAK_DEST}/etc
       - install -Dm 644 ${FLATPAK_ID}.metainfo.xml ${FLATPAK_DEST}/share/metainfo/${FLATPAK_ID}.metainfo.xml
