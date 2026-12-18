@@ -1,9 +1,9 @@
 app-id: com.opera.Opera
 runtime: org.freedesktop.Platform
-runtime-version: '25.08'
+runtime-version: '26.08'
 sdk: org.freedesktop.Sdk
 base: org.chromium.Chromium.BaseApp
-base-version: '25.08'
+base-version: '26.08'
 command: opera
 separate-locales: false
 finish-args:
@@ -15,8 +15,10 @@ finish-args:
   - --socket=cups
   - --socket=pcsc # FIDO2
   - --socket=pulseaudio
-  - --socket=x11
+  - --socket=fallback-x11
   - --socket=wayland
+  - --allow=bluetooth # Passkeys on a phone (FIDO2 hybrid transport)
+  - --system-talk-name=org.bluez
   - --system-talk-name=org.freedesktop.UPower
   - --talk-name=com.canonical.AppMenu.Registrar
   - --talk-name=org.freedesktop.FileManager1
@@ -30,6 +32,8 @@ finish-args:
   - --own-name=org.mpris.MediaPlayer2.chromium.*
   - --filesystem=xdg-download
   - --filesystem=/run/.heim_org.h5l.kcm-socket
+  # To load policies from the host's /etc/opt/opera/policies (see opera.sh)
+  - --filesystem=host-etc:ro
   - --persist=.pki
   # For GNOME proxy resolution
   - --filesystem=xdg-run/dconf
@@ -86,6 +90,9 @@ modules:
       # Unpack Opera from deb archive
       - bsdtar --to-stdout -xf opera.deb 'data.tar*' | bsdtar -xf - --strip-components=4
         --include='./usr/lib/x86_64-linux-gnu/opera-stable'
+        --include='./usr/share/doc/opera-stable/copyright'
+      - install -Dm 644 opera-stable/copyright -t ${FLATPAK_DEST}/share/licenses/${FLATPAK_ID}/opera
+      - rm opera-stable/copyright
       - mv opera-stable ${FLATPAK_DEST}/opera
       - install -Dm 644 cobalt.ini ${FLATPAK_DEST}/etc
       - install -Dm 644 ${FLATPAK_ID}.metainfo.xml ${FLATPAK_DEST}/share/metainfo/${FLATPAK_ID}.metainfo.xml

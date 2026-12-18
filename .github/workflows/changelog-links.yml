@@ -1,0 +1,36 @@
+name: Add changelog links
+
+on:
+  pull_request:
+    branches: [master]
+    paths: [com.opera.Opera.metainfo.xml]
+
+permissions:
+  contents: write
+
+jobs:
+  add-links:
+    # Only update PRs opened by the Flathub bot from a branch in this repo
+    if: >-
+      github.event.pull_request.user.login == 'flathubbot' &&
+      github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      # Flathub doesn't allow actions/checkout, so use git directly
+      - name: Add missing changelog links
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+        run: |
+          gh auth setup-git
+          git clone --depth 1 --branch "$HEAD_REF" "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" repo
+          cd repo
+          python3 .github/add-changelog-links.py
+          if git diff --quiet; then
+            echo "Nothing to add"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "chore: add changelog link to metainfo"
+          git push origin "HEAD:refs/heads/$HEAD_REF"
