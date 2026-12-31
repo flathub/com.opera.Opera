@@ -133,8 +133,8 @@ modules:
     sources:
       - type: archive
         url: 
-          https://github.com/Ld-Hagen/nwjs-ffmpeg-prebuilt/releases/download/nwjs-ffmpeg-0.122.0/0.122.0-linux-x64.zip
-        sha256: 889b8e83b7efc46b234171bfea8817412bc64cbd2b82d3b24229317fbeee7cbe
+          https://github.com/Ld-Hagen/nwjs-ffmpeg-prebuilt/releases/download/nwjs-ffmpeg-0.123.0/0.123.0-linux-x64.zip
+        sha256: 55c9919e759b1291990979795d002c3419f86bbf76675c7ef5da308f27623581
         x-checker-data:
           type: json
           url: https://api.github.com/repos/Ld-Hagen/nwjs-ffmpeg-prebuilt/releases/latest
